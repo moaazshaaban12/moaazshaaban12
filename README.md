@@ -14,7 +14,10 @@
 
 **Computer Engineer | Mobile & Full-Stack Developer** — passionate about building **AI-powered** cross-platform apps, clean backends, and products that actually ship.
 
-- 🔭 Currently building **FitApp** (AI-coached fitness app) and running IT @ **Eleva**
+- 🔭 Building and selling business software: **Masarati** (olive press accounting) and **Marketi** (shop & supermarket management)
+- 💪 **[Musclory](https://play.google.com/store/apps/details?id=com.musclory.app)**: all-in-one fitness platform on Google Play
+- 🧰 **[TriToolNexus](https://tritoolnexus.com)**: 40+ privacy-first browser tools that run locally, no uploads
+- 🏢 IT Manager @ **Eleva** · Computer Engineering student at Al-Hawash Private University
 - 🌱 Exploring **LLM integration**, AI agents, and workflow automation
 - 💡 I turn complex ideas into **finished, multilingual products** (AR · EN · DE · ES)
 - 👯 Open to collaborate on **Flutter, React Native & AI** projects
@@ -59,6 +62,7 @@
 ![Gemini](https://img.shields.io/badge/Gemini_API-886FBF?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![LLM APIs](https://img.shields.io/badge/LLM_APIs-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-FF6F61?style=for-the-badge&logo=probot&logoColor=white)
+![Claude API](https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 
 **Tools & Cloud**
