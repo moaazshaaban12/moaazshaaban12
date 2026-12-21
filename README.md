@@ -16,7 +16,7 @@
 
 - 🔭 Building and selling business software: **Masarati** (olive press accounting) and **Marketi** (shop & supermarket management)
 - 💪 **[Musclory](https://play.google.com/store/apps/details?id=com.musclory.app)**: all-in-one fitness platform on Google Play
-- 🧰 **[TriToolNexus](https://tritoolnexus.com)**: 40+ privacy-first browser tools that run locally, no uploads
+- 🧰 **[TriToolNexus](https://www.linkedin.com/in/moaaz-shaaban)**: 40+ privacy-first browser tools that run locally, no uploads
 - 🏢 IT Manager @ **Eleva** · Computer Engineering student at Al-Hawash Private University
 - 🌱 Exploring **LLM integration**, AI agents, and workflow automation
 - 💡 I turn complex ideas into **finished, multilingual products** (AR · EN · DE · ES)
@@ -25,7 +25,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/moaaz-shaaban)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:moaazshaaban12@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-3730A3?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tritoolnexus.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-3730A3?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.linkedin.com/in/moaaz-shaaban)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/moaazshaaban12)
 
 ---
@@ -79,7 +79,7 @@
 <p align="center">
   <a href="https://linkedin.com/in/moaaz-shaaban"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:moaazshaaban12@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://tritoolnexus.com"><img src="https://img.shields.io/badge/Portfolio-3730A3?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/moaaz-shaaban"><img src="https://img.shields.io/badge/Portfolio-3730A3?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 </p>
 
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=674DA0&height=100&section=footer)
